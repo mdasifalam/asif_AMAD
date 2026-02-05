@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "564004579418",
+    "project_id": "locshr",
+    "storage_bucket": "locshr.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:564004579418:android:1a8c22f2a1937716749063",
+        "android_client_info": {
+          "package_name": "com.example.locationshare"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2tqe58glFIsiu5_8KZl-oxSIU37ERJKU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
